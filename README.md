@@ -1,39 +1,39 @@
 # 🌱 GreenTech Solutions – Projet Power BI
 
-## 📌 Présentation
+## Présentation
 
 Projet réalisé dans le cadre du BUT SD2 – S3 (2026).
 
 L'objectif est de concevoir une application Power BI permettant d'analyser la performance énergétique des logements d'une ville, dans le cadre d'une demande fictive d'Enedis.
 
-## 🎯 Objectifs
+## Objectifs
 - Collecter et nettoyer les données avec Power Query.
 - Modéliser les données.
 - Créer des indicateurs avec DAX.
 - Concevoir des tableaux de bord interactifs.
 - Faciliter l'analyse et la comparaison des performances énergétiques.
 
-## 🛠️ Technologies
+## Technologies
 - **Power BI** : visualisation et analyse des données.
 - **Power Query** : préparation des données.
 - **DAX** : création des mesures.
 - **GitHub** : gestion du projet.
 - **Canva / Figma** : conception des maquettes.
 
-## 📁 Livrables
+## Livrables
 - Application Power BI (`.pbix`)
 - Maquettes de l'application.
 - Documentation technique.
 - Documentation fonctionnelle.
 - Vidéo de démonstration.
 
-## 👥 Équipe
+## Équipe
 
 - GOUT Florestan
 - CIRAK Amina
 - HEUILLARD Arthur
 
-## 📅 Informations
+## Informations
 
 - Formation : SD2 – S3
 - Année : 2026
