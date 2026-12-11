@@ -2,7 +2,11 @@
 
 ## Vidéo de présentation du Projet
 [![Démo du projet](https://img.youtube.com/vi/QM0XmAXip3Y/0.jpg)](https://youtu.be/QM0XmAXip3Y)
+
+## Lien de la maquette PowerBI
+[Voir la maquette sur Canva](https://canva.link/4l4aes8eow6z3o6)
 ## Présentation
+
 
 Projet réalisé dans le cadre du BUT SD2 – S3 (2026).
 
