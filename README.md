@@ -6,6 +6,11 @@
 ## Lien de la maquette PowerBI
 [Voir la maquette sur Canva](https://canva.link/4l4aes8eow6z3o6)
 
+
+## Lien du rapport PowerBI
+[Ouvrir le rapport PowerBi]([https://canva.link/4l4aes8eow6z3o6](https://app.powerbi.com/groups/bc790222-fb73-4627-aa4e-f245e9ac10f7/list?experience=power-bi))
+
+
 ## Présentation
 
 
