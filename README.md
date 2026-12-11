@@ -1,5 +1,7 @@
 # 🌱 GreenTech Solutions – Projet Power BI
 
+## Vidéo de présentation du Projet
+[![Démo du projet](https://img.youtube.com/vi/QM0XmAXip3Y/0.jpg)](https://youtu.be/QM0XmAXip3Y)
 ## Présentation
 
 Projet réalisé dans le cadre du BUT SD2 – S3 (2026).
