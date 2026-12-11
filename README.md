@@ -8,7 +8,7 @@
 
 
 ## Lien du rapport PowerBI
-[Ouvrir le rapport PowerBi]((https://app.powerbi.com/groups/bc790222-fb73-4627-aa4e-f245e9ac10f7/list?experience=power-bi))
+[Ouvrir le rapport PowerBi](https://app.powerbi.com/groups/bc790222-fb73-4627-aa4e-f245e9ac10f7/list?experience=power-bi)
 
 
 ## Présentation
